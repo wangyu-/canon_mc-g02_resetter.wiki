@@ -34,7 +34,14 @@ This project consist of a read(dump) program and a write program.
 The write program is literally the resetter of the chip. But in order to use the write program, you need a rom. 
 
 To get a rom, you need either:
-1. get it from someone else, maybe on the internet.
-2. dump a rom by youself. (before your kartridge is full)
+1. get it from someone else who already did the dump, maybe on the internet.
+2. dump a rom by youself. 
 
+The dumped rom just allows you to set the cartrige back to exactly the same status as the time the rom is dumped, thus can be used to reset the cartridge. So if you want to dump it by youself, do it early, before you cartridege is filled up.
+
+#### Connect the chip to arduino
+
+<img src="https://github.com/wangyu-/canon_mc-g02_resetter/blob/90f3febe345bee0e14daf593a8b206829f14307f/images/wire1.png" width="400">
+<img src="https://github.com/wangyu-/canon_mc-g02_resetter/blob/90f3febe345bee0e14daf593a8b206829f14307f/images/wire2.png" width="390">
+<img src="https://github.com/wangyu-/canon_mc-g02_resetter/blob/90f3febe345bee0e14daf593a8b206829f14307f/images/wire3.png" width="340">
 
