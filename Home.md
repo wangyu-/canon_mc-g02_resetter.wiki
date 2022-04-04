@@ -81,7 +81,7 @@ If you get something else such as `Wire Not Ready!!!`, then there must be someth
 
 It's suggested to dump it 2 times, and make sure the 2 dumps are identical, in case you get a corrupted dump.
 
-#### Write a dumped rom
+#### Write the dumped rom to chip
 
 Open the program inside `sketch_hack_write` with Arduino IDE,  You copy the whole `const unsigned char my_rom1[] PROGMEM={0xXX,0xXX,0xXX,0xXX,...}`,  and paste it into the correct place of the program opened in Arduino IDE(there is an indicator to help you locate the place).
 
