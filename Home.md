@@ -112,8 +112,16 @@ Both the read program and write program used [2] [3] as reference during writing
 
 Your cartridge chip is now "resetted". Insert the chip back to the cartridge and attach the cartridge into printer.  (You possibly want to clean/dry the wasted inks inside before reusing the cartridge.)
 
+
+## Q/A
+
+#### Q: Why not you (the author) share a dumped rom, so that I don't need to dump it by myself.
+A: That content dumped from Cannon chip might has somekind of copyright, sharing it might involve me into legal trouble. 
+
 ## Reference
 
 [1] https://microcontrollerslab.com/24c04-two-wire-serial-eeprom-interrfacing-arduino/
+
 [2] https://www.youtube.com/watch?v=WZ5GESc6424&t=629s&ab_channel=SMtrainingacademy
+
 [3] https://github.com/P-Find/arduino-24c16
