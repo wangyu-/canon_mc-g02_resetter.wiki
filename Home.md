@@ -8,7 +8,13 @@ Maintenance Cartridge is a cartridge inside some printers, not limited to Canon,
 
 #### What is MC-G02
 
-MC-G02 is one type of Maintenance Cartridge used inside the recent Canon PIXMA G series printers. 
+MC-G02 is one type of Maintenance Cartridge used inside the recent Canon PIXMA G series printers，including:
+
+US Version: G620/G1220/G2260/G3260
+
+Chinese Version: G580/G680/G1820/G2820/G2860/G3820/G3860
+
+(and other versions in other countries..)
 
 #### What Stops you from reusing the MC-G02 Maintenance Cartridge
 
