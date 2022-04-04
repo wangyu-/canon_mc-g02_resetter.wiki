@@ -128,7 +128,7 @@ A: That content dumped from Cannon chip might has some kind of copyright, sharin
 A: Those methods only works for old printers. As far as I know, for the new Canon printers with MC-G02, at the moment there is no such known easy methods. 
 
 #### Q: What's the chip inside MC-G02
-A: For the MC-G02 I got, it's lables as `416RT` by `STMicroelectronics`, which is acutally a `M24C16-R`, the datasheet can be found from the ST website[4].  Seems like there are also chips labeled as `G16` `4G16`, but the function of chip should be compatible with `416RT`.
+A: For the MC-G02 I got, it's labled as `416RT` by `STMicroelectronics`, which is acutally a `M24C16-R`, the datasheet can be found from the ST website[4].  Seems like there are also chips labeled as `G16` `4G16`, but the function of chip should be compatible with `416RT`.
 
 ## Reference
 
