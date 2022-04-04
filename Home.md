@@ -121,6 +121,9 @@ A: That content dumped from Cannon chip might has some kind of copyright, sharin
 #### Q: Why do I need Arduino and connect the wires, I heard that one can reset Canon printer counters by just pressing some buttons on the printer or use the "Serivice Tool" software.
 A: Those methods only works for old printers. As far as I know, for the new Canon printers with MC-G02, at the moment there is no such known easy methods. 
 
+#### Q: What's the chip inside MC-G02
+A: For the MC-G02 I got, it's lables as `416RT` by `STMicroelectronics`, which is acutally a `M24C16-R`, the datasheet can be found from the ST website[4].
+
 ## Reference
 
 [1] https://microcontrollerslab.com/24c04-two-wire-serial-eeprom-interrfacing-arduino/
@@ -128,3 +131,5 @@ A: Those methods only works for old printers. As far as I know, for the new Cano
 [2] https://www.youtube.com/watch?v=WZ5GESc6424&t=629s&ab_channel=SMtrainingacademy
 
 [3] https://github.com/P-Find/arduino-24c16
+
+[4] https://www.st.com/en/memories/m24c16-r.html
