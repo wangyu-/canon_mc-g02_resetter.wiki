@@ -130,6 +130,10 @@ A: Those methods only works for old printers. As far as I know, for the new Cano
 #### Q: What's the chip inside MC-G02
 A: For the MC-G02 I got, it's labled as `416RT` by `STMicroelectronics`, which is acutally a `M24C16-R`, the datasheet can be found from the ST website[4].  Seems like there are also chips labeled as `G16` `4G16`, but the function of chip should be compatible with `416RT`.
 
+#### Q: Does this project work for other cartridges?
+
+Might work for other cartridges as well, without modification or small modification, as long as a similiar chip is used.
+
 ## Reference
 
 [1] https://microcontrollerslab.com/24c04-two-wire-serial-eeprom-interrfacing-arduino/
