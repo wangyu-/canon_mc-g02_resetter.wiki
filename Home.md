@@ -41,7 +41,79 @@ The dumped rom just allows you to set the cartrige back to exactly the same stat
 
 #### Connect the chip to arduino
 
+Detach the cartridge from printer, remove the chip from the cartridge, and connect the wires.
+
 <img src="https://github.com/wangyu-/canon_mc-g02_resetter/blob/90f3febe345bee0e14daf593a8b206829f14307f/images/wire1.png" width="400">
 <img src="https://github.com/wangyu-/canon_mc-g02_resetter/blob/90f3febe345bee0e14daf593a8b206829f14307f/images/wire2.png" width="390">
 <img src="https://github.com/wangyu-/canon_mc-g02_resetter/blob/90f3febe345bee0e14daf593a8b206829f14307f/images/wire3.png" width="340">
 
+Those two resistors are of 10k ohm, used as "pull-up" resistors. The circut is suggested by [1].
+
+#### Dump the rom (if you can't get a rom from others)
+
+Open the program inside `sketch_hack_read` with Arduino IDE, upload it to Arduino and run. 
+
+If everthing is as expected, you will get the following output from Serial Monitor (use baud rate `9600`):
+ 
+```
+Start Dumping...
+Below is your rom:
+
+const unsigned char my_rom1[] PROGMEM=
+{
+0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,...,
+...
+...
+}
+```
+
+Then the `{0xXX,0xXX,0xXX,0xXX,...}` stuff is the rom you dumped.  Each 0xXX represents a byte, you should get 2048 such bytes. Since the chip is a eeprom of 16Kbits. Save this for future use, better with the `const unsigned char my_rom1[] PROGMEM=` prefix, so that it can be copied as a whole conveniently.
+
+If you get something esle such as `Wire Not Ready!!!`, then there must be something wrong. (e.g. your wire is not correctly or solidly connected).
+
+##### Note
+
+It's suggested to dump it at 2 times, and make sure the 2 dumps are identical, in case you get a corrupted dump.
+
+#### Write a dumped rom
+
+Open the program inside `sketch_hack_write` with Arduino IDE,  You copy the whole `const unsigned char my_rom1[] PROGMEM={0xXX,0xXX,0xXX,0xXX,...}`,  and paste it into the correct place of the program opened in Arduino IDE(there is an indicator to help you locate the place).
+
+
+upload it to Arduino and run. If everthing is as expected, you will get the following output from Serial Monitor (baud rate 9600):
+
+```
+Start Writing Rom...
+current writing page:0
+current writing page:16
+......
+current writing page:112
+
+Write Done!
+
+Start Dumping for Verification...
+Check if this dump matches with before by youself:
+
+const unsigned char my_rom1[] PROGMEM=
+{
+0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,0xXX,...,
+...
+...
+}
+```
+
+The program first write the dumped rom into the chip, and then start a verification dump. You at least need to do a fast eyeball check of the value: the verification dump should be idential to the rom you used for write.  For extra safety, it's suggest to make sure those values are identical by some diff tools (e.g. `vimdiff`).
+
+##### Note
+
+Both the read program and write program used [2] [3] as reference during writing.
+
+#### All Done.
+
+Your cartridge chip is now "resetted". Insert the chip back to the cartridge and attach the cartridge into printer.  (You possibly want to clean/dry the wasted inks inside before reusing the cartridge.)
+
+## Reference
+
+[1] https://microcontrollerslab.com/24c04-two-wire-serial-eeprom-interrfacing-arduino/
+[2] https://www.youtube.com/watch?v=WZ5GESc6424&t=629s&ab_channel=SMtrainingacademy
+[3] https://github.com/P-Find/arduino-24c16
