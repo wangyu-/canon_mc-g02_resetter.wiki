@@ -118,6 +118,9 @@ Your cartridge chip is now "resetted". Insert the chip back to the cartridge and
 #### Q: Why don't you (the author) share a dumped rom, so that I don't need to dump it by myself.
 A: That content dumped from Cannon chip might has some kind of copyright, sharing it might involve me into legal trouble. So, sorry I can't shared. Get one by yourself. Possibly from your or your friend's cartridge before it's used up, or from internet.
 
+#### Q: Why do I need Arduino and connect the wires, I heard that one can reset Canon printer counters by just pressing some buttons on the printer or use the "Serivice Tool" software.
+A: Those methods only works for old printers. As far as I know, for the new Canon printers with MC-G02, at the moment there is no such known easy methods. 
+
 ## Reference
 
 [1] https://microcontrollerslab.com/24c04-two-wire-serial-eeprom-interrfacing-arduino/
