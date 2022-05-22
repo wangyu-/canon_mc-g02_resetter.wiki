@@ -79,7 +79,7 @@ If you get something else such as `Wire Not Ready!!!`, then there must be someth
 
 ##### Note
 
-It's suggested to dump it 2 times, and make sure the 2 dumps are identical, in case you get a corrupted dump.
+It's <del>suggested</del> mandatory to dump it 2 times, and make sure the 2 dumps are identical, in case you get a corrupted dump.
 
 #### Write the dumped rom to chip
 
