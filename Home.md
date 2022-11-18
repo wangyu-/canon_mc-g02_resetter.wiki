@@ -4,7 +4,7 @@ This project uses Arduino to reset the chip inside your Canon printer's MC-G02 M
 
 #### What is Maintenance Cartridge
 
-Maintenance Cartridge is a cartridge inside some printers, not limited to Canon, it's the place where the "wasted inks" are stored. This cartridge will eventually become full, and your printer will reuse to print and more. Then normally you have to buy a new one from Canon.
+Maintenance Cartridge is a cartridge inside some printers, not limited to Canon, it's the place where the "wasted inks" are stored. This cartridge will eventually become full, and your printer will refuse to print any more. Then normally you have to buy a new one from Canon.
 
 #### What is MC-G02
 
