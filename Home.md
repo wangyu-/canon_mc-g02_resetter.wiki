@@ -134,6 +134,8 @@ A: For the MC-G02 I got, it's labled as `416RT` by `STMicroelectronics`, which i
 
 Might work for other cartridges as well, without modification or small modification, as long as a similiar chip is used.
 
+This project is confirmed (by user) to work with MC-G01 without any modification needed, see discussions [here](https://github.com/wangyu-/canon_mc-g02_resetter/issues/2).
+
 ## Reference
 
 [1] https://microcontrollerslab.com/24c04-two-wire-serial-eeprom-interrfacing-arduino/
