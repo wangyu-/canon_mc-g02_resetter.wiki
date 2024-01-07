@@ -81,6 +81,10 @@ If you get something else such as `Wire Not Ready!!!`, then there must be someth
 
 It's <del>suggested</del> mandatory to dump it 2 times, and make sure the 2 dumps are identical, in case you get a corrupted dump.
 
+##### Note2
+
+It's strongly suggested to upload the `sketch_hack_read` program to your Arduino before you connect the cartridge chip into the circuit. So that you are sure at the moment you connect your chip, the program running on arduino is indeed the correct one.
+
 #### Write the dumped rom to chip
 
 Open the program inside `sketch_hack_write` with Arduino IDE,  You copy the whole `const unsigned char my_rom1[] PROGMEM={0xXX,0xXX,0xXX,0xXX,...}`,  and paste it into the correct place of the program opened in Arduino IDE(there is an indicator to help you locate the place).
